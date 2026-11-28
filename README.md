@@ -15,12 +15,14 @@ Available on the Elgato Marketplace. Windows 10 / 11, Stream Deck 7.6 or later. 
 | **Share Screen** | Opens the meeting app's share picker so you can choose a screen or window. In Teams and Webex a second press closes the picker. In Webex and Slack the key shows *Sharing* while you share, and a press stops the share |
 | **Leave Meeting** | Hold for 2 seconds to leave. A ring fills up while you hold, so a quick tap never ends your call |
 | **Push to Talk** | Your microphone is on only while you hold the key (or a Stream Deck Pedal). Can be switched to push to mute |
-| **Meeting Status** | IN MEETING, the meeting app and how long the meeting has been running, with small microphone and camera icons. Works on keys, Stream Deck + dials and the Stream Deck Neo info bar |
+| **Meeting Status** | IN MEETING, the meeting app and how long the meeting has been running, with small icons for your microphone, camera, raised hand and screen share. Works on keys, Stream Deck + dials and the Stream Deck Neo info bar |
 
 ![The same keys in every meeting](images/every-app.png)
 
 ## Live state
 The keys press the meeting app's own buttons, so everyone in the call sees you muted, and they read the state back from the app: mute with your mouse in the meeting window and the keys follow within half a second. The meeting window can be behind other windows or minimized.
+
+Each state has its own look: a soft glow in the state's color, a short pop when it changes, a raised hand that waves and counts how long it has been up, a Share key that beats like a live signal (with a timer) while you share and shows a running dashed border while you pick a screen, a ring around the microphone that grows with your voice, and a blinking dot while your camera is on. Keys that have nothing to show stay still.
 
 ![Every key shows what the meeting shows](images/live-state.png)
 
@@ -33,7 +35,7 @@ The keys press the meeting app's own buttons, so everyone in the call sees you m
 ![Leave on purpose, talk when you mean to](images/safe.png)
 
 ## Stream Deck + and Neo
-The Microphone dial shows your microphone level as a bar, with a live meter inside it showing how loud the microphone hears you. Turn the dial to change the Windows microphone level (1, 2, 5 or 10% per click). The Meeting Status dial and the Neo info bar show the meeting timer with your microphone and camera state.
+The Microphone dial shows your microphone level as a bar, with a live meter inside it showing how loud the microphone hears you. Turn the dial to change the Windows microphone level (1, 2, 5 or 10% per click). The Meeting Status dial and the Neo info bar show the meeting timer with small icons for your microphone, camera, raised hand and screen share.
 
 ![Stream Deck + microphone dial](images/dial.png)
 
