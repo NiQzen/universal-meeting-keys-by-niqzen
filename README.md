@@ -12,7 +12,7 @@ Available on the Elgato Marketplace. Windows 10 / 11, Stream Deck 7.6 or later. 
 | **Microphone** | Mutes or unmutes you in the meeting. Red means muted. On a Stream Deck + dial: press or tap to mute, turn for the microphone level |
 | **Camera** | Turns your camera on or off |
 | **Raise Hand** | Raises or lowers your hand |
-| **Share Screen** | Opens the meeting app's share picker so you can choose a screen or window; press again while sharing to stop |
+| **Share Screen** | Opens the meeting app's share picker so you can choose a screen or window. In Teams and Webex a second press closes the picker. In Webex and Slack the key shows *Sharing* while you share, and a press stops the share |
 | **Leave Meeting** | Hold for 2 seconds to leave. A ring fills up while you hold, so a quick tap never ends your call |
 | **Push to Talk** | Your microphone is on only while you hold the key (or a Stream Deck Pedal). Can be switched to push to mute |
 | **Meeting Status** | IN MEETING, the meeting app and how long the meeting has been running, with small microphone and camera icons. Works on keys, Stream Deck + dials and the Stream Deck Neo info bar |
